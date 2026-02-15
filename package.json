@@ -1,0 +1,26 @@
+{
+  "name": "ecorisk-assessment-platform",
+  "version": "1.0.0",
+  "description": "Platform analisis risiko ekologi terintegrasi untuk penilaian komprehensif risiko bencana, dampak ekonomi, dan keberlanjutan lingkungan",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "risk-assessment",
+    "sustainability",
+    "ecological",
+    "environment",
+    "economics"
+  ],
+  "author": "EcoRisk Development Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "cdnDependencies": {
+    "tailwindcss": "https://cdn.tailwindcss.com",
+    "chart.js": "https://cdn.jsdelivr.net/npm/chart.js",
+    "font-awesome": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  }
+}
